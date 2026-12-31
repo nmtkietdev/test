@@ -1006,7 +1006,7 @@ local tbl = {
 				fn3("ImageLabel", {
 					Size = UDim2.new(1, 0, 1, 0),
 					BackgroundTransparency = 1,
-					Image = "rbxassetid://110191849060367",
+					Image = "rbxassetid://114989472058616",
 					Parent = Frame4,
 				}),
 				999
@@ -1670,7 +1670,7 @@ local tbl = {
 					fn3("ImageLabel", {
 						Size = UDim2.new(1, 0, 1, 0),
 						BackgroundTransparency = 1,
-						Image = "rbxassetid://110191849060367",
+						Image = "rbxassetid://114989472058616",
 						Parent = TextButton,
 					}),
 					999
@@ -91726,7 +91726,7 @@ setreadonly(gg, true)
 														Window:Notify({
 															Title = "Shadow Hub",
 															Text = fn9("Đang hop server tìm berry"),
-															Image = "rbxassetid://110191849060367",
+															Image = "rbxassetid://114989472058616",
 															Duration = 5,
 														})
 
@@ -91738,7 +91738,7 @@ setreadonly(gg, true)
 														Window:Notify({
 															Title = "Shadow Hub",
 															Text = fn9("Đang hop server tìm berry"),
-															Image = "rbxassetid://110191849060367",
+															Image = "rbxassetid://114989472058616",
 															Duration = 5,
 														})
 
@@ -91750,7 +91750,7 @@ setreadonly(gg, true)
 														Window:Notify({
 															Title = "Shadow Hub",
 															Text = fn9("Đang hop server tìm berry"),
-															Image = "rbxassetid://110191849060367",
+															Image = "rbxassetid://114989472058616",
 															Duration = 5,
 														})
 
@@ -91762,7 +91762,7 @@ setreadonly(gg, true)
 														Window:Notify({
 															Title = "Shadow Hub",
 															Text = fn9("Đang hop server tìm berry"),
-															Image = "rbxassetid://110191849060367",
+															Image = "rbxassetid://114989472058616",
 															Duration = 5,
 														})
 
@@ -91775,7 +91775,7 @@ setreadonly(gg, true)
 													Window:Notify({
 														Title = "Shadow Hub",
 														Text = fn9("Đang hop server tìm berry"),
-														Image = "rbxassetid://110191849060367",
+														Image = "rbxassetid://114989472058616",
 														Duration = 5,
 													})
 
@@ -91788,7 +91788,7 @@ setreadonly(gg, true)
 												Window:Notify({
 													Title = "Shadow Hub",
 													Text = fn9("Đang hop server tìm berry"),
-													Image = "rbxassetid://110191849060367",
+													Image = "rbxassetid://114989472058616",
 													Duration = 5,
 												})
 
@@ -92234,7 +92234,7 @@ setreadonly(gg, true)
 													Window:Notify({
 														Title = "Shadow Hub",
 														Text = fn9("Đang hop server tìm berry"),
-														Image = "rbxassetid://110191849060367",
+														Image = "rbxassetid://114989472058616",
 														Duration = 5,
 													})
 
@@ -92246,7 +92246,7 @@ setreadonly(gg, true)
 													Window:Notify({
 														Title = "Shadow Hub",
 														Text = fn9("Đang hop server tìm berry"),
-														Image = "rbxassetid://110191849060367",
+														Image = "rbxassetid://114989472058616",
 														Duration = 5,
 													})
 
@@ -92258,7 +92258,7 @@ setreadonly(gg, true)
 													Window:Notify({
 														Title = "Shadow Hub",
 														Text = fn9("Đang hop server tìm berry"),
-														Image = "rbxassetid://110191849060367",
+														Image = "rbxassetid://114989472058616",
 														Duration = 5,
 													})
 
@@ -92270,7 +92270,7 @@ setreadonly(gg, true)
 													Window:Notify({
 														Title = "Shadow Hub",
 														Text = fn9("Đang hop server tìm berry"),
-														Image = "rbxassetid://110191849060367",
+														Image = "rbxassetid://114989472058616",
 														Duration = 5,
 													})
 
@@ -92283,7 +92283,7 @@ setreadonly(gg, true)
 												Window:Notify({
 													Title = "Shadow Hub",
 													Text = fn9("Đang hop server tìm berry"),
-													Image = "rbxassetid://110191849060367",
+													Image = "rbxassetid://114989472058616",
 													Duration = 5,
 												})
 
@@ -92296,7 +92296,7 @@ setreadonly(gg, true)
 											Window:Notify({
 												Title = "Shadow Hub",
 												Text = fn9("Đang hop server tìm berry"),
-												Image = "rbxassetid://110191849060367",
+												Image = "rbxassetid://114989472058616",
 												Duration = 5,
 											})
 
@@ -92793,7 +92793,7 @@ setreadonly(gg, true)
 																	Window:Notify({
 																		Title = "Shadow Hub",
 																		Text = fn9("Đang hop server tìm berry"),
-																		Image = "rbxassetid://110191849060367",
+																		Image = "rbxassetid://114989472058616",
 																		Duration = 5,
 																	})
 
@@ -92805,7 +92805,7 @@ setreadonly(gg, true)
 																	Window:Notify({
 																		Title = "Shadow Hub",
 																		Text = fn9("Đang hop server tìm berry"),
-																		Image = "rbxassetid://110191849060367",
+																		Image = "rbxassetid://114989472058616",
 																		Duration = 5,
 																	})
 
@@ -92817,7 +92817,7 @@ setreadonly(gg, true)
 																	Window:Notify({
 																		Title = "Shadow Hub",
 																		Text = fn9("Đang hop server tìm berry"),
-																		Image = "rbxassetid://110191849060367",
+																		Image = "rbxassetid://114989472058616",
 																		Duration = 5,
 																	})
 
@@ -92829,7 +92829,7 @@ setreadonly(gg, true)
 																	Window:Notify({
 																		Title = "Shadow Hub",
 																		Text = fn9("Đang hop server tìm berry"),
-																		Image = "rbxassetid://110191849060367",
+																		Image = "rbxassetid://114989472058616",
 																		Duration = 5,
 																	})
 
@@ -92842,7 +92842,7 @@ setreadonly(gg, true)
 																Window:Notify({
 																	Title = "Shadow Hub",
 																	Text = fn9("Đang hop server tìm berry"),
-																	Image = "rbxassetid://110191849060367",
+																	Image = "rbxassetid://114989472058616",
 																	Duration = 5,
 																})
 
@@ -92855,7 +92855,7 @@ setreadonly(gg, true)
 															Window:Notify({
 																Title = "Shadow Hub",
 																Text = fn9("Đang hop server tìm berry"),
-																Image = "rbxassetid://110191849060367",
+																Image = "rbxassetid://114989472058616",
 																Duration = 5,
 															})
 
@@ -106716,7 +106716,7 @@ setreadonly(gg, true)
 													Window:Notify({
 														Title = "THÀNH CÔNG",
 														Text = fn9("Chúc Mừng! Bạn Đã Sở Hữu Soul Guitar."),
-														Image = "rbxassetid://110191849060367",
+														Image = "rbxassetid://114989472058616",
 														Duration = 5,
 													})
 
@@ -106729,7 +106729,7 @@ setreadonly(gg, true)
 													Text = fn9(
 														"Chưa Đủ Nguyên Liệu (Bones, Ecto, Dark Frag, Frags)!"
 													),
-													Image = "rbxassetid://110191849060367",
+													Image = "rbxassetid://114989472058616",
 													Duration = 7,
 												})
 
@@ -152315,7 +152315,7 @@ setreadonly(gg, true)
 																						.. beltName
 																						.. " không hỗ trợ tự động. Anh em tự làm tay nhé!"
 																				),
-																				Image = "rbxassetid://110191849060367",
+																				Image = "rbxassetid://114989472058616",
 																				Duration = 10,
 																			})
 
@@ -152345,7 +152345,7 @@ setreadonly(gg, true)
 																								.. beltName
 																								.. "! Đang lấy đai mới..."
 																						),
-																						Image = "rbxassetid://110191849060367",
+																						Image = "rbxassetid://114989472058616",
 																						Duration = 5,
 																					})
 
@@ -152381,7 +152381,7 @@ setreadonly(gg, true)
 																							"Bắt đầu farm nhiệm vụ đai: "
 																								.. beltName
 																						),
-																						Image = "rbxassetid://110191849060367",
+																						Image = "rbxassetid://114989472058616",
 																						Duration = 5,
 																					})
 																				end
@@ -152396,7 +152396,7 @@ setreadonly(gg, true)
 																								.. beltName
 																								.. "! Đang lấy đai mới..."
 																						),
-																						Image = "rbxassetid://110191849060367",
+																						Image = "rbxassetid://114989472058616",
 																						Duration = 5,
 																					})
 
@@ -152432,7 +152432,7 @@ setreadonly(gg, true)
 																							"Bắt đầu farm nhiệm vụ đai: "
 																								.. beltName
 																						),
-																						Image = "rbxassetid://110191849060367",
+																						Image = "rbxassetid://114989472058616",
 																						Duration = 5,
 																					})
 
@@ -152451,7 +152451,7 @@ setreadonly(gg, true)
 																								.. beltName
 																								.. "! Đang lấy đai mới..."
 																						),
-																						Image = "rbxassetid://110191849060367",
+																						Image = "rbxassetid://114989472058616",
 																						Duration = 5,
 																					})
 
@@ -152487,7 +152487,7 @@ setreadonly(gg, true)
 																							"Bắt đầu farm nhiệm vụ đai: "
 																								.. beltName
 																						),
-																						Image = "rbxassetid://110191849060367",
+																						Image = "rbxassetid://114989472058616",
 																						Duration = 5,
 																					})
 
@@ -152503,7 +152503,7 @@ setreadonly(gg, true)
 																						"Bắt đầu farm nhiệm vụ đai: "
 																							.. beltName
 																					),
-																					Image = "rbxassetid://110191849060367",
+																					Image = "rbxassetid://114989472058616",
 																					Duration = 5,
 																				})
 
@@ -154675,7 +154675,7 @@ setreadonly(gg, true)
 										Text = fn9(
 											"Đang up Draco, lưu ý KHÔNG tắt chức năng up tộc Rồng!"
 										),
-										Image = "rbxassetid://110191849060367",
+										Image = "rbxassetid://114989472058616",
 										Duration = 5,
 									})
 
@@ -172147,7 +172147,7 @@ setreadonly(gg, true)
 				Window:Notify({
 					Title = "Bắt Đầu Nhập Code",
 					Text = fn9("Vui lòng không tắt Hub. Đang cày code..."),
-					Image = "rbxassetid://110191849060367",
+					Image = "rbxassetid://114989472058616",
 					Duration = 3,
 				})
 			end)
@@ -172184,7 +172184,7 @@ setreadonly(gg, true)
 					Window:Notify({
 						Title = "Redeem Hoàn Tất!",
 						Text = fn9("Đã thử nhập toàn bộ code trong danh sách."),
-						Image = "rbxassetid://110191849060367",
+						Image = "rbxassetid://114989472058616",
 						Duration = 5,
 					})
 				end)
@@ -178253,7 +178253,7 @@ setreadonly(gg, true)
 	Window:Notify({
 		Title = "Script Đã Tải Xong",
 		Text = fn9("Thank For Used Shadow Hub"),
-		Image = "rbxassetid://110191849060367",
+		Image = "rbxassetid://114989472058616",
 		Duration = 5,
 	})
 
